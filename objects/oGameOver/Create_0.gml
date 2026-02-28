@@ -1,0 +1,1 @@
+oScore.final_score = oScore.touch_count

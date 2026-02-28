@@ -1,0 +1,16 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":1,"path":"folders/Objects.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"oGameOver","order":5,"path":"objects/oGameOver/oGameOver.yy",},
+    {"name":"oScore","order":4,"path":"objects/oScore/oScore.yy",},
+    {"name":"oSlime","order":1,"path":"objects/oSlime/oSlime.yy",},
+    {"name":"oSolid","order":3,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oTree","order":2,"path":"objects/oTree/oTree.yy",},
+    {"name":"rGameOver","order":3,"path":"rooms/rGameOver/rGameOver.yy",},
+    {"name":"Room1","order":2,"path":"rooms/Room1/Room1.yy",},
+    {"name":"sSlime","order":1,"path":"sprites/sSlime/sSlime.yy",},
+    {"name":"sTree","order":2,"path":"sprites/sTree/sTree.yy",},
+  ],
+}
